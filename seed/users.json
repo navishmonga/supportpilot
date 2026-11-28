@@ -1,0 +1,52 @@
+[
+  {
+    "id": "usr-admin-01",
+    "name": "Rita Admin",
+    "email": "admin@supportpilot.demo",
+    "password": "Demo@1234",
+    "role": "admin",
+    "is_available": true,
+    "avatar_color": "#10B981",
+    "queues": ["billing", "technical-support", "product-feedback", "general"]
+  },
+  {
+    "id": "usr-maya-02",
+    "name": "Maya Chen",
+    "email": "maya@supportpilot.demo",
+    "password": "Demo@1234",
+    "role": "agent",
+    "is_available": true,
+    "avatar_color": "#06B6D4",
+    "queues": ["technical-support", "general"]
+  },
+  {
+    "id": "usr-daniel-03",
+    "name": "Daniel Okafor",
+    "email": "daniel@supportpilot.demo",
+    "password": "Demo@1234",
+    "role": "agent",
+    "is_available": true,
+    "avatar_color": "#8B5CF6",
+    "queues": ["technical-support"]
+  },
+  {
+    "id": "usr-priya-04",
+    "name": "Priya Nair",
+    "email": "priya@supportpilot.demo",
+    "password": "Demo@1234",
+    "role": "agent",
+    "is_available": true,
+    "avatar_color": "#EC4899",
+    "queues": ["billing", "general"]
+  },
+  {
+    "id": "usr-lucas-05",
+    "name": "Lucas Meyer",
+    "email": "lucas@supportpilot.demo",
+    "password": "Demo@1234",
+    "role": "agent",
+    "is_available": true,
+    "avatar_color": "#F59E0B",
+    "queues": ["billing", "product-feedback"]
+  }
+]
