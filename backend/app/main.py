@@ -20,8 +20,11 @@ from app.api.routers import auth, tickets, public, webhooks, kb, analytics, agen
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     logger.info("Starting up SupportPilot API backend...")
-    init_db()
-    run_startup_recovery_sweep()
+    try:
+        init_db()
+        run_startup_recovery_sweep()
+    except Exception as e:
+        logger.error(f"Startup DB initialization failed (app will run degraded): {e}")
     yield
     logger.info("Shutting down SupportPilot API backend...")
     client = get_client()
